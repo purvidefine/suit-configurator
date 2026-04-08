@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" fill="currentColor">
+  <!-- Jacket Body -->
+  <path d="M75 60 L60 65 L40 80 L25 120 L20 200 L18 350 L22 380 L75 385 L80 370 L85 385 L140 390 L150 385 L160 390 L215 385 L220 370 L225 385 L278 380 L282 350 L280 200 L275 120 L260 80 L240 65 L225 60" fill="currentColor" stroke="none"/>
+
+  <!-- Collar/Lapels -->
+  <path d="M75 60 L100 45 L120 35 L135 30 L150 28 L165 30 L180 35 L200 45 L225 60 L210 90 L190 110 L175 100 L165 75 L155 65 L150 63 L145 65 L135 75 L125 100 L110 110 L90 90 Z" fill="currentColor" stroke="none" opacity="0.85"/>
+
+  <!-- Lapel Lines -->
+  <path d="M125 100 L110 110 L105 200" fill="none" stroke="rgba(0,0,0,0.15)" stroke-width="1.5"/>
+  <path d="M175 100 L190 110 L195 200" fill="none" stroke="rgba(0,0,0,0.15)" stroke-width="1.5"/>
+
+  <!-- Collar notch -->
+  <path d="M100 70 L110 80" fill="none" stroke="rgba(0,0,0,0.2)" stroke-width="1"/>
+  <path d="M200 70 L190 80" fill="none" stroke="rgba(0,0,0,0.2)" stroke-width="1"/>
+
+  <!-- Front opening -->
+  <line x1="150" y1="63" x2="150" y2="385" stroke="rgba(0,0,0,0.1)" stroke-width="1"/>
+
+  <!-- Buttons -->
+  <circle cx="152" cy="200" r="4" fill="rgba(0,0,0,0.2)"/>
+  <circle cx="152" cy="250" r="4" fill="rgba(0,0,0,0.2)"/>
+
+  <!-- Breast pocket -->
+  <line x1="168" y1="145" x2="190" y2="142" stroke="rgba(0,0,0,0.15)" stroke-width="1.2"/>
+
+  <!-- Left pocket flap -->
+  <path d="M100 260 L100 270 L145 270 L145 260" fill="none" stroke="rgba(0,0,0,0.12)" stroke-width="1.2"/>
+
+  <!-- Right pocket flap -->
+  <path d="M155 260 L155 270 L200 270 L200 260" fill="none" stroke="rgba(0,0,0,0.12)" stroke-width="1.2"/>
+
+  <!-- Shoulder seams -->
+  <path d="M75 60 L100 55" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
+  <path d="M225 60 L200 55" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
+
+  <!-- Sleeve left -->
+  <path d="M25 120 L10 200 L5 300 L8 340 L55 345 L60 330 L55 200 L40 130" fill="currentColor" stroke="none" opacity="0.92"/>
+
+  <!-- Sleeve right -->
+  <path d="M275 120 L290 200 L295 300 L292 340 L245 345 L240 330 L245 200 L260 130" fill="currentColor" stroke="none" opacity="0.92"/>
+</svg>

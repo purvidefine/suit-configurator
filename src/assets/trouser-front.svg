@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" fill="currentColor">
+  <!-- Waistband -->
+  <rect x="70" y="10" width="160" height="25" rx="2" fill="currentColor" stroke="rgba(0,0,0,0.15)" stroke-width="1"/>
+
+  <!-- Waistband button -->
+  <circle cx="150" cy="22" r="4" fill="rgba(0,0,0,0.2)"/>
+
+  <!-- Belt loops -->
+  <rect x="95" y="8" width="6" height="30" rx="1" fill="currentColor" stroke="rgba(0,0,0,0.1)" stroke-width="0.5"/>
+  <rect x="125" y="8" width="6" height="30" rx="1" fill="currentColor" stroke="rgba(0,0,0,0.1)" stroke-width="0.5"/>
+  <rect x="170" y="8" width="6" height="30" rx="1" fill="currentColor" stroke="rgba(0,0,0,0.1)" stroke-width="0.5"/>
+  <rect x="200" y="8" width="6" height="30" rx="1" fill="currentColor" stroke="rgba(0,0,0,0.1)" stroke-width="0.5"/>
+
+  <!-- Left leg -->
+  <path d="M70 35 L65 100 L60 200 L55 300 L58 400 L62 435 L140 435 L142 400 L145 300 L148 200 L150 100 L150 35 Z" fill="currentColor" stroke="none"/>
+
+  <!-- Right leg -->
+  <path d="M150 35 L150 100 L152 200 L155 300 L158 400 L160 435 L238 435 L240 400 L245 300 L240 200 L235 100 L230 35 Z" fill="currentColor" stroke="none"/>
+
+  <!-- Center crease left -->
+  <line x1="100" y1="50" x2="98" y2="430" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+
+  <!-- Center crease right -->
+  <line x1="200" y1="50" x2="198" y2="430" stroke="rgba(0,0,0,0.06)" stroke-width="1"/>
+
+  <!-- Fly -->
+  <path d="M150 35 L148 100" fill="none" stroke="rgba(0,0,0,0.12)" stroke-width="1.2"/>
+
+  <!-- Pleat -->
+  <path d="M120 35 L118 80" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="0.8"/>
+  <path d="M180 35 L182 80" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="0.8"/>
+
+  <!-- Inseam shadow -->
+  <path d="M142 435 L150 200 L160 435" fill="none" stroke="rgba(0,0,0,0.05)" stroke-width="1"/>
+
+  <!-- Left pocket opening -->
+  <path d="M75 40 Q85 55 100 50" fill="none" stroke="rgba(0,0,0,0.12)" stroke-width="1.2"/>
+
+  <!-- Right pocket opening -->
+  <path d="M225 40 Q215 55 200 50" fill="none" stroke="rgba(0,0,0,0.12)" stroke-width="1.2"/>
+
+  <!-- Hem lines -->
+  <line x1="62" y1="432" x2="140" y2="432" stroke="rgba(0,0,0,0.08)" stroke-width="0.8"/>
+  <line x1="160" y1="432" x2="238" y2="432" stroke="rgba(0,0,0,0.08)" stroke-width="0.8"/>
+</svg>
